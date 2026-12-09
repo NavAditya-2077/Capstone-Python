@@ -1,0 +1,16 @@
+$ python main.py add "" Work High 2026-12-20        # empty title
+Error: Title cannot be empty.
+$ python main.py add "Gym" Gaming High 2026-12-20    # bad category
+Error: Category must be one of: Study, Work, Personal, Health, Other.
+$ python main.py add "Gym" Health High 2026-13-45    # impossible date
+Error: Due date '2026-13-45' is not a valid date. Use YYYY-MM-DD.
+$ python main.py add "Gym" Health High 2026-12-20 --minutes 1441   # boundary
+Error: Estimated minutes must be between 1 and 1440.
+$ python main.py done 999                            # unknown id
+Error: No task with id 999.
+$ python main.py done abc                            # non-numeric id
+Error: Task id must be a whole number.
+$ python main.py --data /tmp/bad.json list           # corrupted file
+Error: Data file '/tmp/bad.json' is corrupted (line 1). Fix or delete it and try again.
+$ python main.py --data /tmp/none.json analyze       # no data
+Error: No tasks available to analyse. Add some tasks first.

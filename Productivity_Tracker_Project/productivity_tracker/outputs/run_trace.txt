@@ -1,0 +1,59 @@
+$ python main.py demo
+Loaded 25 sample tasks (exam-season history) into data/tasks.json
+
+$ python main.py list --status Pending
+ID  Title                           Category  Priority Status      Due        
+------------------------------------------------------------------------------
+18  Probability problem practice    Study     High     Pending     2026-12-12 
+6   Watch Figma prototyping tutor…  Study     Low      Pending     2026-12-03 
+13  Grocery shopping                Personal  Low      Pending     2026-12-07 
+19  Web Dev JavaScript practice     Study     Medium   Pending     2026-12-13 
+22  Design Thinking prototype rev…  Study     Low      Pending     2026-12-14 
+
+$ python main.py add "Revise Maths unit 2" Study High 2026-12-20 --minutes 90
+Added task #26: Revise Maths unit 2
+
+$ python main.py search python
+ID  Title                           Category  Priority Status      Due        
+------------------------------------------------------------------------------
+4   Python loops practice set       Study     Medium   Completed   2026-11-30 
+14  Python revision units 1 and 2   Study     High     Completed   2026-12-08 
+15  Python revision units 3 and 4   Study     High     Completed   2026-12-09 
+16  Python lab programs revision    Study     High     In Progress 2026-12-10 
+17  Build Python capstone project   Study     High     Completed   2026-12-09 
+
+$ python main.py done 26 --actual 80
+Completed task #26: Revise Maths unit 2
+
+$ python main.py update 18 --priority High --due 2026-12-15
+Updated task #18: Probability problem practice [Pending]
+
+$ python main.py analyze
+=== PRODUCTIVITY SUMMARY ===
+  Total Tasks               26
+  Completed                 19
+  Pending                   7
+  Overdue                   2
+  Completion Rate           73.1
+  On Time Rate              73.7
+  Avg Days To Complete      2.5
+  Estimate Ratio            1.12
+
+=== COMPLETION RATE BY CATEGORY (%) ===
+  Personal    87.5
+  Study       66.7
+
+=== INSIGHTS ===
+  - You completed 19 of 26 tasks (73.1% completion rate).
+  - 73.7% of completed tasks were finished on or before their due date.
+  - Tasks take 2.5 days on average from creation to completion.
+  - Strongest category: Personal (87.5% done). Needs attention: Study (66.7% done).
+  - 2 pending task(s) are overdue - clear these first.
+  - Time estimates are accurate (actual/estimate = 1.12).
+  - Weekly completions are rising (3 -> 8).
+
+Charts saved:
+  charts/completion_by_category.png
+  charts/weekly_trend.png
+  charts/status_by_priority.png
+  charts/estimate_vs_actual.png

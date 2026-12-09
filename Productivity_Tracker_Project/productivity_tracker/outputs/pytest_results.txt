@@ -1,0 +1,53 @@
+============================= test session starts ==============================
+platform linux -- Python 3.13.18, pytest-9.1.1, pluggy-1.6.0 -- /usr/local/bin/python3
+cachedir: .pytest_cache
+rootdir: /home/claude/productivity_tracker
+plugins: anyio-4.15.1, platformdirs-4.13.5
+collecting ... collected 44 items
+
+tests/test_tracker.py::test_add_valid_task PASSED                        [  2%]
+tests/test_tracker.py::test_persistence_between_sessions PASSED          [  4%]
+tests/test_tracker.py::test_update_and_complete PASSED                   [  6%]
+tests/test_tracker.py::test_reopen_clears_completion PASSED              [  9%]
+tests/test_tracker.py::test_delete_and_id_not_reused_incorrectly PASSED  [ 11%]
+tests/test_tracker.py::test_search_case_insensitive PASSED               [ 13%]
+tests/test_tracker.py::test_priority_sorting PASSED                      [ 15%]
+tests/test_tracker.py::test_priority_score_rules PASSED                  [ 18%]
+tests/test_tracker.py::test_invalid_title[] PASSED                       [ 20%]
+tests/test_tracker.py::test_invalid_title[   ] PASSED                    [ 22%]
+tests/test_tracker.py::test_invalid_title[None] PASSED                   [ 25%]
+tests/test_tracker.py::test_invalid_title[123] PASSED                    [ 27%]
+tests/test_tracker.py::test_invalid_category_priority[Gaming-Low] PASSED [ 29%]
+tests/test_tracker.py::test_invalid_category_priority[Work-Urgent] PASSED [ 31%]
+tests/test_tracker.py::test_invalid_category_priority[-Low] PASSED       [ 34%]
+tests/test_tracker.py::test_invalid_dates[2026-13-45] PASSED             [ 36%]
+tests/test_tracker.py::test_invalid_dates[12/20/2026] PASSED             [ 38%]
+tests/test_tracker.py::test_invalid_dates[tomorrow] PASSED               [ 40%]
+tests/test_tracker.py::test_invalid_dates[] PASSED                       [ 43%]
+tests/test_tracker.py::test_invalid_dates[None] PASSED                   [ 45%]
+tests/test_tracker.py::test_invalid_minutes[abc] PASSED                  [ 47%]
+tests/test_tracker.py::test_invalid_minutes[] PASSED                     [ 50%]
+tests/test_tracker.py::test_invalid_minutes[-5] PASSED                   [ 52%]
+tests/test_tracker.py::test_invalid_minutes[0] PASSED                    [ 54%]
+tests/test_tracker.py::test_invalid_minutes[1500000000.0] PASSED         [ 56%]
+tests/test_tracker.py::test_invalid_minutes[True] PASSED                 [ 59%]
+tests/test_tracker.py::test_invalid_minutes[None] PASSED                 [ 61%]
+tests/test_tracker.py::test_unknown_task_id PASSED                       [ 63%]
+tests/test_tracker.py::test_update_rejects_bad_field_and_empty PASSED    [ 65%]
+tests/test_tracker.py::test_empty_search_keyword PASSED                  [ 68%]
+tests/test_tracker.py::test_title_length_boundary PASSED                 [ 70%]
+tests/test_tracker.py::test_minutes_boundaries PASSED                    [ 72%]
+tests/test_tracker.py::test_leap_day_dates PASSED                        [ 75%]
+tests/test_tracker.py::test_past_date_rule PASSED                        [ 77%]
+tests/test_tracker.py::test_whitespace_title_normalised PASSED           [ 79%]
+tests/test_tracker.py::test_corrupted_json PASSED                        [ 81%]
+tests/test_tracker.py::test_non_list_json PASSED                         [ 84%]
+tests/test_tracker.py::test_empty_and_missing_file PASSED                [ 86%]
+tests/test_tracker.py::test_csv_export PASSED                            [ 88%]
+tests/test_tracker.py::test_analysis_metrics PASSED                      [ 90%]
+tests/test_tracker.py::test_analysis_no_data PASSED                      [ 93%]
+tests/test_tracker.py::test_analysis_creates_charts PASSED               [ 95%]
+tests/test_tracker.py::test_analysis_with_nothing_completed PASSED       [ 97%]
+tests/test_tracker.py::test_cli_error_exit_codes PASSED                  [100%]
+
+============================== 44 passed in 1.16s ==============================
